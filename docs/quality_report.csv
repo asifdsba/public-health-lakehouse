@@ -1,0 +1,5 @@
+cycle,definition,weighted_prev_pct,L1,L2,L3_missed_cases,L3
+j,copd_any,9.3,PASS,FAIL,0,PASS
+j,copd_o_only,4.5,PASS,PASS,280,FAIL
+j,copd_gk_only,7.4,PASS,PASS,124,FAIL
+l,copd_any,5.6,PASS,PASS,0,PASS
