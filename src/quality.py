@@ -13,6 +13,7 @@ def read(path):
 
 
 CODEBOOK = {"j": ["MCQ160G", "MCQ160K", "MCQ160O"], "l": ["MCQ160P"]}
+CODEBOOK["h"] = CODEBOOK["i"] = CODEBOOK["j"]
 L2_MAX_CHANGE = 0.50  # fixed before looking at results
 
 

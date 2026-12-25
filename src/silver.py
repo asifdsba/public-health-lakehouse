@@ -24,6 +24,7 @@ cycles = {
     "l": {"copd_any": ["MCQ160P"]},
 }
 
+cycles["h"] = cycles["i"] = cycles["j"]
 for cyc, defs in cycles.items():
     df = (read(f"demo_{cyc}").select(keep)
           .join(read(f"mcq_{cyc}").drop("source_file", "source_sha256", "ingested_at"), "SEQN", "left")

@@ -3,3 +3,9 @@ j,copd_any,9.3,PASS,FAIL,0,PASS
 j,copd_o_only,4.5,PASS,PASS,280,FAIL
 j,copd_gk_only,7.4,PASS,PASS,124,FAIL
 l,copd_any,5.6,PASS,PASS,0,PASS
+h,copd_any,8.1,PASS,PASS,0,PASS
+h,copd_o_only,3.4,PASS,PASS,262,FAIL
+h,copd_gk_only,6.7,PASS,PASS,82,FAIL
+i,copd_any,7.9,PASS,PASS,0,PASS
+i,copd_o_only,3.1,PASS,PASS,259,FAIL
+i,copd_gk_only,6.7,PASS,PASS,70,FAIL
