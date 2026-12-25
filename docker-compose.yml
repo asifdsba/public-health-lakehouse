@@ -1,0 +1,6 @@
+services:
+  lakehouse:
+    build: .
+    volumes:
+      - .:/app
+    command: python src/smoke_test.py
